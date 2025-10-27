@@ -1,2 +1,3 @@
 id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_gi_brain_gi_brain,gi_brain.gi_brain,model_gi_brain_gi_brain,base.group_user,1,1,1,1
+access_gi_brain_article,gi_brain.articles,model_gi_brain_article,base.group_user,1,1,1,1
+access_gi_brain_member,gi_brain.members,model_gi_brain_members,base.group_user,1,1,1,1

@@ -1,3 +1,4 @@
 # -*- coding: utf-8 -*-
 
-from . import models
+from . import gi_brain_article
+from . import gi_brain_members

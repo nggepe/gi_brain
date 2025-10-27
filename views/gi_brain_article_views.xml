@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<odoo>
+	<record id="gi_brain_article_view_form" model="ir.ui.view">
+		<field name="name">gi_brain.article.form</field>
+		<field name="model">gi.brain.article</field>
+		<field name="arch" type="xml">
+			<form string="Gi-Brain Article">
+				<div style="display: flex;">
+					<div class="article_sidebar_container" style="width: 250px;"></div>
+					<sheet style="flex-grow: 1;">
+						<div class="oe_title">
+							<h1 name="name" string="Name" />
+						</div>
+						<div class="oe_middle">
+							<field name="body" widget="html" />
+						</div>
+					</sheet>
+				</div>
+			</form>
+		</field>
+	</record>
+
+	<record id="action_gi_brain_articles" model="ir.actions.act_window">
+		<field name="name">Gi-Brain Articles</field>
+		<field name="res_model">gi.brain.article</field>
+		<field name="view_mode">form</field>
+		<field name="view_id" ref="gi_brain_article_view_form" />
+		<field name="path">gi-brain</field>
+	</record>
+</odoo>
