@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<odoo>
+	<data noupdate="1">
+		<record id="welcome_gi_brain" model="gi.brain.article">
+			<field name="name">Welcome to GI-Brain</field>
+			<field name="visibility">public</field>
+			<field name="body">
+				<![CDATA[
+				<p>Welcome to GI-Brain! This is your first article. You can edit it or create new
+				articles from the sidebar.</p>
+				]]>
+			</field>
+			<field name="sequence">1</field>
+		</record>
+	</data>
+</odoo>

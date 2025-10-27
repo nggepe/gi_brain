@@ -1,5 +1,35 @@
+.article_main_flex_container {
+    // Subtract navbar and control panel height from viewport height.
+    // Fallback values are for safety if CSS variables are not present.
+    height: calc(100vh - var(--o-navbar-height, 56px) - var(--o-control-panel-height, 52px));
+}
+
+.article_sidebar_container {
+    min-width: 250px;
+    width: 250px;
+    flex-shrink: 0;
+}
+
 .article_sidebar {
     background-color: #f8f9fa;
     padding: 1rem;
     height: 100%;
+    overflow-y: auto; /* Add scroll for long article lists */
+}
+
+.resizer {
+    width: 5px;
+    cursor: col-resize;
+    background-color: var(--o-cc2-btn-secondary-border, #7a7979);
+    flex-shrink: 0;
+    transition: background-color 0.2s ease-in-out;
+    &:hover{
+        background-color: var(--o-cc2-btn-primary, #55a1ff);
+    }
+}
+
+.article_content_container {
+    flex-grow: 1;
+    padding-left: 1rem;
+    overflow-y: auto; /* Add scroll for long article content */
 }

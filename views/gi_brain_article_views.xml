@@ -5,16 +5,15 @@
 		<field name="model">gi.brain.article</field>
 		<field name="arch" type="xml">
 			<form string="Gi-Brain Article">
-				<div style="display: flex;">
-					<div class="article_sidebar_container" style="width: 250px;"></div>
-					<sheet style="flex-grow: 1;">
-						<div class="oe_title">
-							<h1 name="name" string="Name" />
-						</div>
-						<div class="oe_middle">
-							<field name="body" widget="html" />
-						</div>
-					</sheet>
+				<div style="display: flex;" class="article_main_flex_container">
+					<div class="article_sidebar_container"></div>
+					<div class="resizer" id="draghandle"></div>
+					<div class="article_content_container">
+						<h1 class="oe_title">
+							<field name="name" string="Name" />
+						</h1>
+						<field name="body" widget="html" />
+					</div>
 				</div>
 			</form>
 		</field>
@@ -26,5 +25,6 @@
 		<field name="view_mode">form</field>
 		<field name="view_id" ref="gi_brain_article_view_form" />
 		<field name="path">gi-brain</field>
+		<field name="res_id" ref="welcome_gi_brain"></field>
 	</record>
 </odoo>

@@ -13,8 +13,10 @@ class GiBrain(models.Model):
         ('public_read_only', 'Public Read Only'),
         ('private', 'Private'),
     ], string='Visibility', default='public')
-    member_ids = fields.One2many('gi.brain.members', 'article_id', string='Members')
+    member_ids = fields.One2many(
+        'gi.brain.members', 'article_id', string='Members')
 
     parent_id = fields.Many2one('gi.brain.article', string='Parent Article')
-    children_ids = fields.One2many('gi.brain.article', 'parent_id', string='Children')
-    
+    children_ids = fields.One2many(
+        'gi.brain.article', 'parent_id', string='Children')
+    sequence = fields.Integer(string='Sequence', default=10)

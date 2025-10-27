@@ -1,15 +1,15 @@
 /** @odoo-module **/
 
 import { Component, xml } from "@odoo/owl";
+import { SideBarItems } from "./sidebar_items";
 
 export class ArticleSidebar extends Component {
-    static template = xml`
+  static template = xml`
         <div class="article_sidebar">
             <ul class="list-group">
-                <li class="list-group-item"><a href="#">Home</a></li>
-                <li class="list-group-item"><a href="#">Settings</a></li>
-                <li class="list-group-item"><a href="#">Profile</a></li>
+                <SideBarItems />
             </ul>
         </div>
     `;
+  static components = { SideBarItems };
 }
