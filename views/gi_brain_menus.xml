@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<odoo>
+	<menuitem
+		name="Gi-Brain"
+		id="menu_gi_brain"
+		groups="base.group_user"
+		web_icon="gi_brain,static/description/icon.png"
+		sequence="70"
+	>
+		<menuitem
+			name="Articles"
+			id="menu_gi_brain_articles"
+			action="action_gi_brain_articles"
+			sequence="1"
+		/>
+	</menuitem>
+</odoo>

@@ -13,22 +13,28 @@
     # Categories can be used to filter modules in modules listing
     # Check https://github.com/odoo/odoo/blob/15.0/odoo/addons/base/data/ir_module_category_data.xml
     # for the full list
-    'category': 'Productivity',
+    'category': 'Productivity/Gi-Brain',
     'version': '0.1',
 
     # any module necessary for this one to work correctly
     'depends': ['base', 'web', 'mail'],
-     "application": True,
+    "application": True,
 
     # always loaded
     'data': [
-        # 'security/ir.model.access.csv',
-        'views/views.xml',
-        'views/templates.xml',
+        'security/ir.model.access.csv',
+        'views/gi_brain_article_views.xml',
+        'views/gi_brain_menus.xml'
     ],
     # only loaded in demonstration mode
     'demo': [
         'demo/demo.xml',
     ],
+    'assets': {
+        'web.assets_backend': [
+            'gi_brain/static/src/components/article_sidebar/article_sidebar.scss',
+            'gi_brain/static/src/components/article_sidebar/article_sidebar.js',
+            'gi_brain/static/src/js/article_form_view.js',
+        ],
+    },
 }
-
